@@ -12,8 +12,8 @@ A music playlist application where users can browse songs, search, filter, and s
 - Playlist is saved in localStorage
 
 ## Links
-- GitHub Repository: []
-- Live Deployment: []
+- GitHub Repository: [https://github.com/Sindre1105/Assignment-3]
+- Live Deployment: [https://sindre1105.github.io/Assignment-3/]
 
 ## Disclaimer
 This is a student project created for educational purposes and is not an official or affiliated website.
