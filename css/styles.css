@@ -51,6 +51,7 @@ body {
   display: grid;
   grid-template-columns: 3fr 1fr;
   gap: 2rem;
+  widt: 100%;
 }
 
 /* --Controls (search, filter, sort)-- */
