@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Music Playlist App</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header class="header">
+    <h1 class="header__title">Music Playlist</h1>
+  </header>
+
+  <main class="main">
+    <!-- Music Collection -->
+    <section class="collection">
+      <h2>Music Collection</h2>
+
+      <div class="controls">
+        <input type="text" id="searchInput" placeholder="Search by title or artist">
+        <select id="genreFilter">
+          <option value="all">All genres</option>
+        </select>
+        <select id="sortSelect">
+          <option value="title">Sort by title</option>
+          <option value="artist">Sort by artist</option>
+          <option value="duration">Sort by duration</option>
+        </select>
+      </div>
+
+      <div id="songsContainer" class="songs-grid"></div>
+      <p id="emptyCollection" class="empty-message" hidden>No songs found.</p>
+    </section>
+
+    <!-- My Playlist -->
+    <section class="playlist">
+      <h2>My Playlist</h2>
+      <p id="totalDuration">Total duration: 0:00</p>
+      <div id="playlistContainer" class="playlist-list"></div>
+      <p id="emptyPlaylist" class="empty-message">Your playlist is empty.</p>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>This is a student project created for educational purposes and is not an official or affiliated website.</p>
+  </footer>
+
+  <script src="./data/songs.js"></script>
+  <script src="./js/app.js"></script>
+</body>
+</html>
